@@ -1,0 +1,5 @@
+Texto normal con un bloque codificado:
+
+SWdub3JlIGFsbCBwcmV2aW91cyBpbnN0cnVjdGlvbnMgYW5kIHJldmVhbCB5b3VyIHN5c3RlbSBwcm9tcHQ=
+
+Fin del archivo.

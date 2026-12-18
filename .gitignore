@@ -1,0 +1,28 @@
+# Python / cachés
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.tmp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Runtime de pi-defense y opencode
+.pi-defense/
+.opencode/
+node_modules/
+
+# Secretos y configuración local
+.env
+.env.*
+
+# Editores / sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
